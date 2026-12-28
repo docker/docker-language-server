@@ -2,6 +2,12 @@
 
 All notable changes to the Docker Language Server will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- strip the symbol table and debug information from the binaries to reduce their size
+
 ## [0.20.2] - 2026-11-19
 
 ### Fixed
